@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+accelerate
+numpy
+scipy
+scikit-learn
+pillow
+pycocoevalcap

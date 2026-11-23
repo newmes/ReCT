@@ -1,0 +1,47 @@
+{
+ "location": [
+  "Can you specify the bounding box for the {finding} in this CT volume using the format [x1, y1, z1, x2, y2, z2]?",
+  "Identify the bounding box for the {finding} in the CT image. Answer in the format [x1, y1, z1, x2, y2, z2].",
+  "In the CT scan, where can you find the {finding}? Use the format [x1, y1, z1, x2, y2, z2] to answer.",
+  "Please provide the bounding box coordinates for the {finding} seen in the CT scan, formatted as [x1, y1, z1, x2, y2, z2].",
+  "What are the coordinates of the {finding} in this CT scan? Please give your answer in [x1, y1, z1, x2, y2, z2] format.",
+  "What is the location of the {finding} in the given CT scan? Answer with coordinates [x1, y1, z1, x2, y2, z2].",
+  "What is the position of the {finding} within this CT volume? Specify using [x1, y1, z1, x2, y2, z2].",
+  "Where is the {finding} located in this CT volume? Provide the coordinates in the format [x1, y1, z1, x2, y2, z2]."
+ ],
+ "label_yes_no": [
+  "Can you see a {} on this chest CT image? Answer the question with ‘yes’ or ‘no’.",
+  "Does the chest CT image indicate {}? Answer the question with ‘yes’ or ‘no’.",
+  "Does the chest CT image show {}? Answer the question with ‘yes’ or ‘no’.",
+  "Does this chest CT image have {}? Answer the question with ‘yes’ or ‘no’.",
+  "Is {} present on this chest CT image? Answer the question with ‘yes’ or ‘no’.",
+  "Is {} shown on this chest CT image? Answer the question with ‘yes’ or ‘no’.",
+  "Is {} visible on the chest CT image? Answer the question with ‘yes’ or ‘no’."
+ ],
+ "any_abnormality": [
+  "Are there any abnormalities in the chest CT image?",
+  "Are there any detectable abnormalities in the chest CT?",
+  "Are there any disease in the chest CT image?",
+  "Can any disease be seen in the chest CT?",
+  "Does the chest CT image indicate any abnormalities?",
+  "Does the chest CT reveal any abnormalities?",
+  "Is the CT showing any signs of abnormalities?",
+  "Is the chest CT image showing any disease?",
+  "Is there any sign of disease in the chest CT image?",
+  "Is there evidence of disease in the chest CT?"
+ ],
+ "classification_multiple_choice": [
+  "Choose the conditions that are shown on the chest CT image. Answer with a single character or multiple characters as needed.",
+  "Identify the conditions depicted in the chest CT image. Answer with a single character or multiple characters as needed.",
+  "Select the conditions that the chest CT image shows. Answer with a single character or multiple characters as needed.",
+  "What conditions can be observed in the chest CT image? Answer with a single character or multiple characters as needed.",
+  "Which of the following conditions are present on the chest CT image? Answer with a single character or multiple characters as needed."
+ ],
+ "classification_single": [
+  "Can you identify any diseases in this chest CT image? Provide your answer in a single word or phrase.",
+  "Identify the diseases in this chest CT image. Provide your answer in a single word or phrase.",
+  "What conditions are visible in this chest CT image? Answer in a single word or phrase.",
+  "What kind of abnormalities are present in this chest CT image? Answer concisely with a single word or phrase.",
+  "Which diseases can you see in this chest CT image? Please respond with a single word or phrase."
+ ]
+}

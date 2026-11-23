@@ -1,0 +1,11 @@
+{
+ "location_qa": {
+  "pleural_effusion": 30228,
+  "pericardial_effusion": 116905,
+  "cardiomegaly": 5335,
+  "lung_opacity": 18299
+ },
+ "location_qa_total": 170767,
+ "label_yes_no_rows": 903384,
+ "any_abnormality_rows": 50188
+}
